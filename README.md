@@ -34,7 +34,4 @@ Keep the files in their current folders and open `index.html` in a browser. No i
 - [Mobile view](screenshots/mobile.png)
 - [Project cards](screenshots/projects.png)
 
-## Project photography
 
-Representative photos from Unsplash show [a smartphone](https://images.unsplash.com/photo-1512428559087-560fa5ceab42), [a construction crew](https://images.unsplash.com/photo-1541888946425-d81bb19240f5), and [a retail checkout](https://images.unsplash.com/photo-1556742049-0cfed4f6a45d).
-"# Portfilio-website-Devixo-solution-tack" 
