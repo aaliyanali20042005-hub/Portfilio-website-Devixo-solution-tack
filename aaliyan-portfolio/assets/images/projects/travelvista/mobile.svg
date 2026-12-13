@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="TravelVista mobile">
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 H 0 V 28" fill="none" stroke="#fff" stroke-opacity=".14"/></pattern></defs>
+<rect width="960" height="540" fill="#312721"/><rect width="960" height="540" fill="url(#grid)"/><circle cx="543" cy="430" r="260" fill="#ffb6b9" opacity=".13"/>
+<g font-family="system-ui, sans-serif" fill="#f5f7fa">
+<rect x="326" y="22" width="308" height="496" rx="17" fill="#111822" stroke="#ffb6b9" stroke-opacity=".5"/>
+<path d="M326 70h308" stroke="#ffffff" opacity=".19"/>
+<circle cx="346" cy="46" r="5" fill="#ffb6b9"/><text x="362" y="51" font-size="14" font-weight="700">TravelVista</text>
+<text x="616" y="50" text-anchor="end" font-size="11" fill="#ffb6b9">MOBILE</text>
+
+<text x="349" y="113" font-size="12" fill="#ffb6b9" letter-spacing="2">BUSINESS</text>
+<text x="349" y="147" font-size="24" font-weight="750">TravelVista</text>
+
+<rect x="349" y="170" width="262" height="48" rx="7" fill="#ffffff" fill-opacity=".075"/><circle cx="362" cy="188" r="3" fill="#ffb6b9"/><text x="372" y="193" font-size="13">Destination overview</text><rect x="372" y="203" width="70" height="3" rx="1" fill="#ffffff" opacity=".22"/><rect x="349" y="227" width="262" height="48" rx="7" fill="#ffffff" fill-opacity=".075"/><circle cx="362" cy="245" r="3" fill="#ffb6b9"/><text x="372" y="250" font-size="13">Day-by-day plan</text><rect x="372" y="260" width="79" height="3" rx="1" fill="#ffffff" opacity=".22"/><rect x="349" y="284" width="262" height="48" rx="7" fill="#ffffff" fill-opacity=".075"/><circle cx="362" cy="302" r="3" fill="#ffb6b9"/><text x="372" y="307" font-size="13">Stop list</text><rect x="372" y="317" width="88" height="3" rx="1" fill="#ffffff" opacity=".22"/>
+
+</g></svg>

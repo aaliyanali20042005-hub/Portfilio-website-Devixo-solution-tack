@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aaliyanali20042005-hub.github.io/Portfilio-website-Devixo-solution-tack/sitemap.xml

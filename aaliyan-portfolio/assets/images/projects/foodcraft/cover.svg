@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="FoodCraft cover">
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 H 0 V 28" fill="none" stroke="#fff" stroke-opacity=".14"/></pattern></defs>
+<rect width="960" height="540" fill="#152624"/><rect width="960" height="540" fill="url(#grid)"/><circle cx="684" cy="84" r="260" fill="#ff9978" opacity=".13"/>
+<g font-family="system-ui, sans-serif" fill="#f5f7fa">
+<rect x="66" y="55" width="828" height="430" rx="17" fill="#111822" stroke="#ff9978" stroke-opacity=".5"/>
+<path d="M66 103h828" stroke="#ffffff" opacity=".19"/>
+<circle cx="86" cy="79" r="5" fill="#ff9978"/><text x="102" y="84" font-size="14" font-weight="700">FoodCraft</text>
+<text x="876" y="83" text-anchor="end" font-size="11" fill="#ff9978">COVER</text>
+
+<text x="89" y="146" font-size="12" fill="#ff9978" letter-spacing="2">E-COMMERCE</text>
+<text x="89" y="180" font-size="31" font-weight="750">FoodCraft</text>
+<rect x="89" y="203" width="782" height="134" rx="10" fill="#eef2e5" fill-opacity="1"/>
+<path d="M503.46000000000004 330l77-109 49 71 35-43 70 81z" fill="#ff9978" opacity=".65"/><circle cx="675.5" cy="229" r="19" fill="#ff9978"/><text x="109" y="258" font-size="31" fill="#141a1b" font-weight="700">Menu collections</text><text x="109" y="285" fill="#26342f" font-size="14">Restaurant website</text><rect x="89" y="351" width="254" height="102" rx="7" fill="#ffffff" fill-opacity=".075"/><circle cx="102" cy="369" r="3" fill="#ff9978"/><text x="112" y="374" font-size="14">Menu collections</text><rect x="112" y="384" width="70" height="3" rx="1" fill="#ffffff" opacity=".22"/><rect x="353" y="351" width="254" height="102" rx="7" fill="#ffffff" fill-opacity=".075"/><circle cx="366" cy="369" r="3" fill="#ff9978"/><text x="376" y="374" font-size="14">Dish detail</text><rect x="376" y="384" width="79" height="3" rx="1" fill="#ffffff" opacity=".22"/><rect x="617" y="351" width="254" height="102" rx="7" fill="#ffffff" fill-opacity=".075"/><circle cx="630" cy="369" r="3" fill="#ff9978"/><text x="640" y="374" font-size="14">Dietary labels</text><rect x="640" y="384" width="88" height="3" rx="1" fill="#ffffff" opacity=".22"/>
+
+</g></svg>
